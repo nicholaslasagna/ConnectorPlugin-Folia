@@ -33,6 +33,14 @@
 
     <dependencyManagement>
         <dependencies>
+            <!-- Align the Netty modules bundled by the shaded plugin. -->
+            <dependency>
+                <groupId>io.netty</groupId>
+                <artifactId>netty-bom</artifactId>
+                <version>4.1.142.Final</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
             <!-- Should be kept in sync with Spigot/Bungee -->
             <dependency>
                 <groupId>com.google.guava</groupId>
